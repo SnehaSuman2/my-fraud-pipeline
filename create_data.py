@@ -7,7 +7,7 @@ os.makedirs("data", exist_ok=True)
 
 data = []
 
-for i in range(1000):
+for i in range(2000):
     amount = random.uniform(-100, 5000)  # some negative values
     is_fraud = 1 if random.random() < 0.05 else 0  # 5% fraud
     data.append([i, amount, is_fraud])
